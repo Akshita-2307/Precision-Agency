@@ -5,7 +5,7 @@ This project focuses on clean UI design, responsive layouts, and reusable React 
 
 ## 🚀 Live Demo
 
-🔗 https://akshita-2307.github.io/React-Project/
+[🔗 https://akshita-2307.github.io/React-Project/](https://akshita-2307.github.io/Precision-Agency/)
 
 ---
 
